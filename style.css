@@ -1,0 +1,108 @@
+* { box-sizing: border-box; }
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    color: #222;
+}
+
+h1 { margin: 0 0 16px; font-size: 22px; }
+h2 { margin: 0 0 12px; font-size: 16px; color: #444; }
+
+.wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.panel {
+    background: #fff;
+    border: 1px solid #e0e4e8;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.05);
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+    align-items: center;
+}
+
+label { font-size: 13px; color: #555; min-width: 60px; }
+
+input, select, button {
+    font: inherit;
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: 1px solid #cfd6dd;
+    background: #fff;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #9ec5fe;
+    border-color: #9ec5fe;
+}
+
+button {
+    cursor: pointer;
+    background: #2b6cb0;
+    color: #fff;
+    border: none;
+    transition: background .15s;
+}
+
+button:hover { background: #245a94; }
+button.danger { background: #c53030; }
+button.danger:hover { background: #9b2c2c; }
+button.ghost { background: #e8edf2; color: #2b6cb0; }
+button.ghost:hover { background: #d6dee6; }
+
+.log {
+    background: #1a202c;
+    color: #d1d5db;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 13px;
+    padding: 12px;
+    border-radius: 8px;
+    height: 320px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    line-height: 1.5;
+}
+
+.log .ok   { color: #68d391; }
+.log .err  { color: #fc8181; }
+.log .info { color: #90cdf4; }
+.log .warn { color: #f6ad55; }
+
+.animal-card {
+    border: 1px solid #e0e4e8;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fafbfc;
+}
+
+.animal-card strong { font-size: 14px; }
+.animal-card small { color: #666; display: block; margin-top: 2px; }
+.animal-card .btns { display: flex; gap: 6px; }
+.animal-card .btns button { padding: 5px 10px; font-size: 13px; }
+
+.status { font-size: 12px; padding: 2px 8px; border-radius: 12px; }
+.status.ok     { background: #c6f6d5; color: #22543d; }
+.status.hungry { background: #feebc8; color: #7b341e; }
+.status.sick   { background: #fed7d7; color: #742a2a; }
+
+.empty { color: #999; font-style: italic; font-size: 14px; }
+
+.scroll { max-height: 420px; overflow-y: auto; }

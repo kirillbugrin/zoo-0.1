@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Зоопарк</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h1>🦁 Зоопарк</h1>
+
+<div class="wrap">
+    <div class="panel">
+        <h2>Добавить животное</h2>
+        <div class="row">
+            <label for="type">Тип:</label>
+            <select id="type">
+                <option value="lion">Лев</option>
+                <option value="elephant">Слон</option>
+                <option value="eagle">Орёл</option>
+                <option value="penguin">Пингвин</option>
+                <option value="crocodile">Крокодил</option>
+                <option value="snake">Змея</option>
+            </select>
+        </div>
+        <div class="row">
+            <label for="name">Имя:</label>
+            <input id="name" placeholder="Например, Лео" />
+        </div>
+        <div class="row">
+            <label for="age">Возраст:</label>
+            <input id="age" type="number" value="3" min="0" />
+            <button id="addBtn">Добавить в вольер</button>
+        </div>
+
+        <h2>Вольер</h2>
+        <div id="enclosure" class="scroll"></div>
+    </div>
+
+    <div class="panel">
+        <h2>Действия</h2>
+        <div class="row">
+            <button id="feedAllBtn" class="ghost">🍖 Покормить всех</button>
+            <button id="soundAllBtn" class="ghost">🔊 Подать голос</button>
+            <button id="statsBtn" class="ghost">📊 Статистика</button>
+        </div>
+        <div class="row">
+            <label for="sickId">Сломать/вылечить:</label>
+            <select id="sickId"></select>
+            <button id="toggleSickBtn" class="danger">Toggle sick</button>
+        </div>
+
+        <h2>Журнал</h2>
+        <div id="log" class="log"></div>
+        <div class="row">
+            <button id="clearLogBtn" class="ghost">Очистить журнал</button>
+        </div>
+    </div>
+</div>
+
+<script src="./main.js"></script>
+</body>
+</html>
